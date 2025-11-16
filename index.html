@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h1>Hello, I'm Yu Hong</h1>
+        <p>Web Developer | Programmer | Designer</p>
+        <a href="#projects" class="btn">See My Project</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a Computer Science student passionate about web development. <br>
+            I am responsible, highly motivated, and eager to gain hands-on experience in the tech industry.
+        </p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <h3>Project 1</h3>
+                <p>A responsive website using HTML, CSS, and JavaScript.</p>
+                <a href="https://cambostor.vercel.app/" target="_blank">View Project</a>
+            </div>
+            <div class="project-card">
+                <h3>Project 2</h3>
+                <p>A simple CRUD app built with React js , tailwind ,  Shadcn.</p>
+                <a href="https://combo-travel.vercel.app/" target="_blank">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p id="formMessage"></p>
+    </section>
+
+   <footer>
+    <p> Yu Hong. Portfolio.</p>
+    <div class="social-icons">
+    <a href="https://web.facebook.com/profile.php?id=100069227441022" target="_blank"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://www.instagram.com/yuminghong_sn?igsh=MWxvMnJzMHh0ZTIwdg%3D%3D&utm_source=qr" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.youtube.com/@yuuminghong3131" target="_blank"><i class="fab fa-youtube"></i></a>
+</div>
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
